@@ -1,0 +1,37 @@
+Hello OS Lab....!!
+Sure! OS (Operating System) gurinchi theory ni bullet points lo simple ga explain chesthanu.
+ Operating System (OS) – Theory
+Definition:** An Operating System is system software that acts as an interface between the user and computer hardware.
+Purpose:** It manages computer hardware and software resources.
+User Interface:** It provides an interface for users to interact with the computer.
+Process Management:** It manages the execution of programs and processes.
+Memory Management:** It allocates and deallocates memory to different programs.
+File Management:** It manages files and directories.
+Device Management:** It controls input and output devices.
+Security:** It protects data and system resources from unauthorized access.
+CPU Scheduling:** It decides which process gets CPU time.
+Error Detection:** It detects and handles system errors.
+ Types of Operating Systems
+1. Batch Operating System
+2. Multiprogramming Operating System
+3. Multitasking Operating System
+4. Multiprocessing Operating System
+5. Time-Sharing Operating System
+6. Distributed Operating System
+7. Network Operating System
+8. Real-Time Operating System
+Examples of Operating Systems
+- Windows
+- Linux
+- macOS
+- Android
+- iOS
+- Unix
+ Advantages of OS
+- Easy to use.
+- Manages system resources.
+- Supports multitasking.
+- Provides security.
+- Manages files efficiently.
+- Improves system performance.
+Next topics:** Process Management, CPU Scheduling, Deadlocks, Memory Management, File Systems, and Disk Scheduling.
